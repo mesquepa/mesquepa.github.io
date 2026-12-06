@@ -420,7 +420,21 @@
     let data = null;
     let currentPath = [];
     let lang = 'ca';
+
+
+    
     let isAdmin = false;
+
+    
+// Accés directe d'administrador
+const params = new URLSearchParams(window.location.search);
+
+if (params.get('admin') === 'admin123') {
+    isAdmin = true;
+    document.body.classList.add('is-admin');
+}
+
+    
     let isLoading = true;
     const ADMIN_PASSWORD = "admin123";
     const STORAGE_KEY = "mesquepa_data";
@@ -501,7 +515,7 @@
 
     function toggleLang() {
       lang = lang === 'ca' ? 'en' : 'ca';
-      document.getElementById('langBtn').innerText = lang === 'ca' ? '🇦🇩 CAT' : '🇬🇧 ENG';
+      document.getElementById('langBtn').innerText = lang === 'ca' ? 'CA' : 'EN';
       render();
     }
 
@@ -527,6 +541,10 @@
       }
       bc.innerHTML = html;
     }
+
+    if (isAdmin) {
+    document.getElementById('adminBar').classList.add('show');
+}
 
     function render() {
       const app = document.getElementById('app');
