@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#104b34">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Més Que Pa</title>
+  <link rel="icon" href="imatges/logo.webp">
+  <link rel="preload" href="fonts/NotoSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estils.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pa" viewBox="0 0 64 64">
+      <path d="M5 38c0-15 13-25 27-25s27 10 27 25c0 11-7 13-27 13S5 49 5 38Zm2 5c12 3 38 3 50 0M22 16c6 4 8 9 8 14M34 14c6 4 8 9 8 13M12 22c5 3 7 8 7 12"/>
+    </symbol>
+    <symbol id="probiotics" viewBox="0 0 64 64">
+      <rect x="15" y="6" width="34" height="8" rx="3"/>
+      <path d="M20 14v4c0 3-6 4-6 11v22q0 7 7 7h22q7 0 7-7V29c0-7-6-8-6-11v-4M14 30q7-4 18 0t18 0M32 52q-2-13 9-15 0 8-9 10m0-3q-10-1-10-10 9 2 10 10ZM24 23h.1m11-3h.1"/>
+    </symbol>
+    <symbol id="artesanies" viewBox="0 0 64 64">
+      <path d="M6 32h52c0 10-7 18-17 20v4H23v-4C13 50 6 42 6 32Zm2 7h48M32 32q1-14 14-24 0 12-8 18M31 30Q15 29 13 13q16 3 18 17Zm7 2q6-10 19-12-2 7-9 12"/>
+    </symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  </svg>
+  <div id="site">
+    <header>
+      <div class="top">
+        <a class="brand" href="#/" aria-label="Més Que Pa"><img src="imatges/logo.webp" alt="">Més Que Pa</a>
+        <div class="tools">
+          <div class="langs"><button id="ca" lang="ca" aria-pressed="true">CA</button><button id="en" lang="en" aria-pressed="false">EN</button></div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <nav id="crumbs" aria-label="Navegació"></nav>
+      <div id="app" aria-live="polite">Carregant el catàleg…</div>
+    </main>
+  </div>
+</body>
+</html>
