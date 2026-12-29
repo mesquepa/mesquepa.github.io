@@ -501,17 +501,17 @@
           "id": "altres-conserves",
           "type": "product",
           "name": {
-            "ca": "Altres Conserves",
+            "ca": "Penjolls",
             "en": "Other Preserves"
           },
           "desc": {
-            "ca": "Conserves artesanes de temporada.",
+            "ca": "",
             "en": "Seasonal artisan preserves."
           },
           "price": "",
           "image": "",
           "ingredients": {
-            "ca": "Fruita o verdura de temporada, sucre, vinagre i espècies.",
+            "ca": "",
             "en": "Seasonal fruit or vegetables, sugar, vinegar and spices."
           }
         }
