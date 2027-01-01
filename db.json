@@ -532,6 +532,16 @@
             "ca": "",
             "en": ""
           }
+        },
+        "i-ee3b5ae7b78a00c5": {
+          "id": "i-ee3b5ae7b78a00c5",
+          "type": "subcategory",
+          "children": {},
+          "name": {
+            "ca": "Post de fusta",
+            "en": ""
+          },
+          "image": ""
         }
       }
     }
